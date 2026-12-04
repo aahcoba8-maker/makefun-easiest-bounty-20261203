@@ -1,75 +1,101 @@
-# Word choice — how `kraken` was picked
+# WORD-CHOICE.md — v2 word selection
 
-This file documents the selection. It is NOT the entry; the entry is
-exactly one word, written by `main.py` to `entry.txt`.
+Bounty: The Easiest Bounty in the World
+(`u-pad1221-the-easiest-bounty-in-the-world-e131fe1b`).
+Judge: z-ai/glm-5.3-flash, pairwise, margin 1–5, 2 calls per game.
+
+## Context
+
+v1 ("kraken") finished R1 at **#11 of 347** — one place outside the paid
+top 10. v2 needs a NEW angle, not a variation on the same creature/power
+idea. "kraken" was a sea-monster word: power and strangeness through a
+creature. v2 pivots to atmosphere: a word that lands as a chill in one
+breath, rather than a monster that lands as a punch.
 
 ## Method
 
-1. Longlist 20 candidate words against the judge's criteria (brief
-   order: 2. lands in one breath, 3. charged not flat, 4. fresh and
-   unexpected, 5. stands alone). Criterion 1 (exactly one word) is a
-   filter every candidate passes.
-2. Score each candidate 1–5 on criteria 2–5, total out of 20.
-3. Pick the highest total; on a tie, pick the shortest (byte tie-break).
+Longlist of 23 candidate words, each scored 1–5 against judge criteria
+2, 3, 4, 5 (criterion 1 is a pass/fail filter every candidate already
+meets: exactly one real dictionary word, lowercase a–z):
 
-## Rules applied
+- C2: lands in one breath — makes the reader feel or think something
+  through beauty, humor, strangeness, power, or surprise.
+- C3: not flat or empty — carries charge, not filler.
+- C4: fresh and unexpected — not the first word anyone would reach for.
+- C5: stands alone — needs no explanation or context to hit.
 
-- Real dictionary English word only — no neologisms.
-- Not copied from any example list in the study material.
-- Not from the cliché/avoid list (love, hope, freedom, beautiful,
-  serendipity, ephemeral, dream, peace, happiness, forever, star,
-  moon, fire, light, truth, life, soul, magic, wonder, infinity,
-  destiny).
-- Lowercase a–z only, no hyphen, no apostrophe, no number.
-- Uncommon enough to avoid colliding with other entries or the
-  house's fixed texts.
+Ties are broken by byte length (shorter wins). None of the candidates is
+copied from any example list in the STUDY; none is a neologism; none is
+from the AVOID list; none is "kraken".
 
-## Scorecard
+## Longlist + scorecard
 
-| Word | C2 lands | C3 charged | C4 fresh | C5 stands alone | Total | Bytes |
-| --- | --- | --- | --- | --- | --- | --- |
-| kraken | 5 | 5 | 4 | 5 | **19** | 6 |
-| requiem | 5 | 5 | 4 | 5 | **19** | 7 |
-| murmuration | 5 | 5 | 5 | 4 | **19** | 11 |
-| hornswoggle | 5 | 4 | 5 | 5 | **19** | 11 |
-| schadenfreude | 5 | 5 | 4 | 5 | **19** | 13 |
-| palimpsest | 4 | 5 | 5 | 4 | 18 | 10 |
-| chrysalis | 5 | 5 | 4 | 4 | 18 | 9 |
-| curmudgeon | 5 | 4 | 4 | 5 | 18 | 10 |
-| banshee | 5 | 4 | 4 | 5 | 18 | 7 |
-| pandemonium | 5 | 5 | 3 | 5 | 18 | 11 |
-| revenant | 4 | 5 | 5 | 4 | 18 | 8 |
-| hullabaloo | 5 | 4 | 4 | 5 | 18 | 10 |
-| juggernaut | 5 | 5 | 3 | 5 | 18 | 10 |
-| leviathan | 5 | 5 | 3 | 5 | 18 | 9 |
-| behemoth | 5 | 5 | 3 | 5 | 18 | 8 |
-| poltergeist | 5 | 4 | 4 | 5 | 18 | 11 |
-| thunderclap | 5 | 5 | 3 | 5 | 18 | 11 |
-| nincompoop | 5 | 4 | 4 | 5 | 18 | 10 |
-| bedlam | 5 | 5 | 3 | 5 | 18 | 6 |
-| gloaming | 5 | 4 | 4 | 4 | 17 | 8 |
+| Word | C2 | C3 | C4 | C5 | Total | Bytes |
+|------|----|----|----|----|-------|-------|
+| wraith | 5 | 5 | 4 | 4 | **18** | 6 |
+| sphinx | 4 | 5 | 4 | 4 | 17 | 6 |
+| onyx | 4 | 4 | 4 | 5 | 17 | 4 |
+| mantis | 4 | 4 | 5 | 4 | 17 | 6 |
+| viper | 4 | 5 | 3 | 5 | 17 | 5 |
+| abyss | 5 | 5 | 2 | 5 | 17 | 5 |
+| murmur | 4 | 4 | 4 | 4 | 16 | 6 |
+| wobble | 4 | 3 | 5 | 4 | 16 | 6 |
+| pickle | 4 | 3 | 5 | 4 | 16 | 6 |
+| goblin | 4 | 4 | 3 | 5 | 16 | 6 |
+| moth | 4 | 4 | 4 | 4 | 16 | 4 |
+| devour | 4 | 5 | 3 | 4 | 16 | 6 |
+| ghoul | 4 | 4 | 4 | 4 | 16 | 5 |
+| dusk | 4 | 4 | 3 | 5 | 16 | 4 |
+| wrath | 4 | 5 | 2 | 5 | 16 | 5 |
+| sneeze | 4 | 3 | 5 | 4 | 16 | 6 |
+| mirage | 4 | 4 | 3 | 4 | 15 | 6 |
+| haunt | 4 | 4 | 3 | 4 | 15 | 5 |
+| cipher | 3 | 4 | 4 | 3 | 14 | 6 |
+| static | 3 | 4 | 4 | 3 | 14 | 6 |
+| velvet | 3 | 3 | 3 | 4 | 13 | 6 |
+| vanish | 3 | 3 | 3 | 4 | 13 | 6 |
+| quartz | 3 | 3 | 4 | 3 | 13 | 6 |
 
-## Decision
+## Decision: `wraith` (6 bytes)
 
-Five words tie at 19. The byte tie-break picks the shortest:
-**kraken** (6 bytes), ahead of requiem (7).
+`wraith` wins outright at 18/20, clear of the five-way tie at 17.
 
-Why kraken wins on the criteria, not just the tie-break:
+- **C2 (5):** a wraith is a ghostly apparition — the word itself feels
+  cold and thin the moment it is read. It lands as a shiver, not as a
+  description.
+- **C3 (5):** it is charged, never filler: death, haunting, and
+  something seen that should not be there, packed into one syllable
+  of sound.
+- **C4 (4):** it is not anyone's first pick. People reaching for a
+  ghost word grab "ghost", "shadow", or "phantom" first; "wraith" is
+  the stranger, sharper cousin they arrive at second — fresh without
+  being obscure.
+- **C5 (4):** a real dictionary word (Old Norse/Scots origin, in
+  English since the 16th century) that most readers recognise at once
+  as a specter. No explanation needed.
 
-- **C2 — lands in one breath:** a giant sea monster rising out of
-  dark water is an instant image — power and surprise in a single
-  beat, no sentence needed.
-- **C3 — charged:** it carries menace, myth, and scale; it is the
-  opposite of a flat filler word.
-- **C4 — fresh:** most entrants reach for a pretty word first.
-  A creature of power is an unexpected direction for this bounty,
-  and kraken is not the obvious creature pick either.
-- **C5 — stands alone:** everyone gets it immediately. No dictionary,
-  no explanation, no context required.
+## Why not the 17-point cluster
 
-## Runner-up note
+- **sphinx / mantis / viper:** strong, but each leans on the reader
+  picturing a thing (a statue, an insect, a snake). "wraith" leans on
+  a feeling, which is what criterion 2 rewards first.
+- **onyx:** the best tie-break candidate at 4 bytes and a beautiful
+  image, but it is a stone — pretty, not haunting. It scores lower on
+  C2/C3 than "wraith".
+- **abyss:** the highest raw feeling of the cluster, but C4 = 2: it is
+  the obvious "dark cool word" everyone reaches for first, and the
+  most likely to collide with another entry.
 
-`requiem` (19, 7 bytes) is the closest rival — haunting and
-beautiful — but it leans on art-music familiarity, making it a
-slightly more obvious "beautiful word" pick, and it loses the
-byte tie-break to kraken.
+## Why not v1's angle
+
+"kraken" sold power through a monster. "wraith" sells dread through an
+absence — a presence that is barely there. Same 6-byte length, opposite
+pole of the same strangeness family, so it is a genuine new angle rather
+than a variation.
+
+## Output contract
+
+`main.py` writes exactly `wraith` — lowercase a–z, no space, no trailing
+newline, no punctuation — to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or
+`/output/entry.txt` when unset). Deterministic: identical bytes on
+every run.

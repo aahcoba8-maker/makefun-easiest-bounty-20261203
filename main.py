@@ -1,30 +1,35 @@
-"""The Easiest Bounty in the World.
+#!/usr/bin/env python3
+"""The Easiest Bounty in the World -- entry v2.
 
-Writes exactly one English word to entry.txt — nothing else.
-The whole bounty is choosing that one word well.
-
-Word: kraken
+Writes exactly one word to the output file: the chosen word, and nothing
+else. The output is the word alone -- no space, no trailing newline, no
+punctuation -- as the bounty requires exactly one word. Standard library
+only. Fully deterministic: every run writes the same bytes, with no
+randomness, no file reads, and no network access.
 """
 
 import os
-import re
+import sys
 
-WORD = "kraken"
-
-# The entry must be exactly one lowercase English word, a-z only.
-_WORD_RE = re.compile(r"^[a-z]+$")
+WORD = "wraith"
 
 
-def main() -> None:
-    if not _WORD_RE.fullmatch(WORD):
-        raise ValueError("WORD must match ^[a-z]+$")
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-    os.makedirs(output_dir, exist_ok=True)
-    path = os.path.join(output_dir, "entry.txt")
-    # Exactly one lowercase word, no trailing newline, no whitespace.
-    with open(path, "w", encoding="utf-8", newline="") as f:
-        f.write(WORD)
+def output_path():
+    directory = os.environ.get("MAKEFUN_OUTPUT_DIR")
+    if directory:
+        return os.path.join(directory, "entry.txt")
+    return "/output/entry.txt"
+
+
+def main():
+    path = output_path()
+    parent = os.path.dirname(path)
+    if parent:
+        os.makedirs(parent, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as handle:
+        handle.write(WORD)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
