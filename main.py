@@ -1,35 +1,27 @@
 #!/usr/bin/env python3
-"""The Easiest Bounty in the World -- entry v2.
+"""The Easiest Bounty in the World -- v3.
 
-Writes exactly one word to the output file: the chosen word, and nothing
-else. The output is the word alone -- no space, no trailing newline, no
-punctuation -- as the bounty requires exactly one word. Standard library
-only. Fully deterministic: every run writes the same bytes, with no
-randomness, no file reads, and no network access.
+Writes exactly one word to entry.txt and nothing else. The word is a
+constant in this file, chosen by the longlist + scorecard in
+WORD-CHOICE.md. The program is deterministic: every run writes the
+same bytes, with no trailing newline, no whitespace, no punctuation.
 """
 
 import os
-import sys
 
-WORD = "wraith"
-
-
-def output_path():
-    directory = os.environ.get("MAKEFUN_OUTPUT_DIR")
-    if directory:
-        return os.path.join(directory, "entry.txt")
-    return "/output/entry.txt"
+WORD = "venom"
 
 
 def main():
-    path = output_path()
-    parent = os.path.dirname(path)
-    if parent:
-        os.makedirs(parent, exist_ok=True)
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    path = os.path.join(out_dir, "entry.txt")
+    os.makedirs(out_dir, exist_ok=True)
+    # The file holds the bare word only: no trailing newline, no
+    # whitespace, no punctuation. The gate accepts 1-280 UTF-8
+    # characters, and the brief's format is the word alone.
     with open(path, "w", encoding="utf-8", newline="") as handle:
         handle.write(WORD)
-    return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()
